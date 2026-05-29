@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🍁 AAFIZAM | Premium Shopping Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- OFFER BAR -->
+
+<div class="offer-bar">
+🔥 Mega Sale | Up to 70% OFF | Free Shipping 🚚
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+🍁 AAFIZAM
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search products...">
+
+<i class="fas fa-search"></i>
+
+</div>
+
+<div class="cart-btn">
+
+<i class="fas fa-shopping-cart"></i>
+
+<span id="cartCount">0</span>
+
+</div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Welcome to
+<span class="highlight">
+AAFIZAM
+</span>
+</h1>
+
+<p>
+Discover premium fashion, electronics,
+beauty products and accessories.
+</p>
+
+<button class="shop-btn" onclick="scrollToProducts()">
+🛍 Shop Now
+</button>
+
+</div>
+
+</section>
+
+<!-- FILTERS -->
+
+<section class="categories">
+
+<button
+class="filter-btn active"
+data-category="all">
+All
+</button>
+
+<button
+class="filter-btn"
+data-category="Fashion">
+Fashion
+</button>
+
+<button
+class="filter-btn"
+data-category="Electronics">
+Electronics
+</button>
+
+<button
+class="filter-btn"
+data-category="Home">
+Home
+</button>
+
+<button
+class="filter-btn"
+data-category="Beauty">
+Beauty
+</button>
+
+<button
+class="filter-btn"
+data-category="Accessories">
+Accessories
+</button>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section">
+
+<h2>
+✨ Trending Products
+</h2>
+
+<div
+id="productContainer"
+class="product-grid">
+
+</div>
+
+</section>
+
+<!-- CART -->
+
+<section class="cart-panel">
+
+<h2>
+🛒 Shopping Cart
+</h2>
+
+<div id="cartItems">
+
+</div>
+
+<div class="cart-total">
+
+Total:
+₹<span id="totalPrice">0</span>
+
+</div>
+
+<button id="clearCart">
+Clear Cart
+</button>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-logo">
+🍁 AAFIZAM
+</div>
+
+<p>
+Shop Happiness, Shop AAFIZAM ✨
+</p>
+
+<p>
+© 2026 AAFIZAM | Crafted by Aafreen
+</p>
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
